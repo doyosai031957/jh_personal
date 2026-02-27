@@ -1,0 +1,54 @@
+.section {
+  width: 100%;
+  background-image: url('/images/patron-lineup-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 28px;
+  padding-bottom: 40px;
+  gap: 0;
+}
+
+.logo {
+  width: min(38%, 220px);
+  height: auto;
+  margin-left: clamp(24px, 5vw, 36px);
+  margin-bottom: 20px;
+}
+
+.lineup {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.btnWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+  padding: 0 clamp(24px, 5vw, 36px);
+}
+
+.viewAllBtn {
+  width: 100%;
+  max-width: 560px;
+  padding: 16px 0;
+  background-color: var(--btn-dark);
+  border-radius: var(--btn-radius);
+  color: var(--color-white);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  border: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.2s;
+}
+
+.viewAllBtn:hover {
+  opacity: 0.85;
+}

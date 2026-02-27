@@ -1,0 +1,107 @@
+.section {
+  background-color: var(--bg-main);
+  padding: var(--section-py) var(--section-px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.eventLabel {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: 0.05em;
+}
+
+.appText {
+  font-size: var(--fs-md);
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.productTitle {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.3;
+}
+
+.eventDesc {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.8;
+  text-align: center;
+}
+
+.gold {
+  color: var(--color-gold);
+}
+
+.productBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.productLogo {
+  width: min(65%, 380px);
+  height: auto;
+}
+
+.price {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.bottleWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.bottleImg {
+  width: min(22%, 140px);
+  height: auto;
+}
+
+.tastingNotes {
+  width: min(92%, 560px);
+  height: auto;
+}
+
+.btnWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.buyBtn {
+  width: min(86%, 520px);
+  padding: 16px 0;
+  background: var(--gradient-btn-blue);
+  border-radius: var(--btn-radius);
+  color: var(--color-white);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  border: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.2s;
+}
+
+.buyBtn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,82 @@
+.section {
+  background-color: var(--bg-main);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--section-py) var(--section-px);
+  gap: 60px;
+}
+
+.drawItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.drawLabel {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.drawTitle {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.3;
+}
+
+.drawSubtitle {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.gold {
+  color: var(--color-gold);
+}
+
+.bottleImg {
+  height: auto;
+  max-height: 420px;
+  max-width: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.cafeBottle {
+  width: min(42%, 240px);
+}
+
+.elAltoBottle {
+  width: min(55%, 300px);
+}
+
+.applyBtn {
+  width: min(60%, 280px);
+  padding: 16px 0;
+  background: var(--gradient-btn-blue);
+  border-radius: var(--btn-radius);
+  color: var(--color-white);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  border: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.2s;
+}
+
+.applyBtn:hover {
+  opacity: 0.9;
+}
