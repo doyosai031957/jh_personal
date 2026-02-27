@@ -1,0 +1,375 @@
+/* ─── Page ─────────────────────────────────────────────────── */
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: #000;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ─── Hero ──────────────────────────────────────────────────── */
+.heroBanner {
+  width: 100%;
+  display: block;
+}
+
+/* ─── Events Card ───────────────────────────────────────────── */
+.heroSpacer {
+  height: 59px;
+  background: #000;
+}
+
+.eventsCardWrap {
+  padding: 0 30px;
+  background: #000;
+}
+
+.eventsCard {
+  border-radius: 10px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.eventsHeader {
+  height: 39px;
+  display: flex;
+  align-items: center;
+  padding: 0 21px;
+  border-radius: 10px 10px 0 0;
+  background: #612314;
+}
+
+.eventsLabel {
+  font-family: 'Orelega One', cursive;
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.eventsGrid {
+  display: flex;
+  align-items: flex-start;
+  padding: 18px 0 24px;
+}
+
+.eventCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  padding: 10px 10px 0;
+}
+
+.eventNum {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+  background-color: #3D1208;
+  border-radius: 50px;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.eventDesc {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.vDivider {
+  flex-shrink: 0;
+  width: 0;
+  border-right: 1px dashed #fff;
+  align-self: stretch;
+  margin: 10px 0;
+}
+
+/* ─── Section Spacer ───────────────────────────────────────── */
+.spacer {
+  height: 60px;
+  background: #000;
+}
+
+/* ─── Tab Row ───────────────────────────────────────────────── */
+.tabRow {
+  display: flex;
+  width: 100%;
+}
+
+.tab {
+  flex: 1;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  border-radius: 20px 20px 0 0;
+}
+
+
+/* ─── Event 01 ──────────────────────────────────────────────── */
+.event01Section {
+  background: #000;
+  padding: 65px 0 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.eventTag {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+}
+
+.eventIntro {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+}
+
+.eventMainTitle {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+}
+
+.orange {
+  color: #E8831A;
+}
+
+.pointsRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pointsText {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.coinImg {
+  width: 35px;
+  height: 35px;
+  display: inline-block;
+}
+
+/* ─── Product Background Box ───────────────────────────────── */
+.productBg {
+  width: 90%;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 30px 20px;
+}
+
+/* ─── Product Row ───────────────────────────────────────────── */
+.productRow {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  gap: 4%;
+}
+
+.bottleImg01 {
+  width: 24%;
+  flex-shrink: 0;
+  height: auto;
+  filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+.productCard {
+  flex: 1;
+  background: #612314;
+  border-radius: 10px;
+  padding: 15px 15px 12px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productName {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.detailsWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.detailRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+}
+
+.detailLabel {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  min-width: 36px;
+}
+
+.detailValue {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.dashedLine {
+  border: none;
+  border-top: 1px dashed #fff;
+  margin: 0;
+}
+
+.buyBtn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #762B18 0%, #C74829 100%);
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 4px;
+  transition: opacity 0.2s;
+}
+
+.buyBtn:hover {
+  opacity: 0.88;
+}
+
+/* ─── Event 02 ──────────────────────────────────────────────── */
+.event02Section {
+  background: radial-gradient(ellipse at 50% 25%, #3D1208 0%, #000 65%);
+  padding: 65px 0 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.event02Title {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+}
+
+.event02Sub {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+}
+
+.bottleImg02 {
+  width: 53%;
+  height: auto;
+  filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.25));
+  margin-top: 8px;
+  margin-right: 60px;
+}
+
+.applyBtn {
+  width: 55%;
+  padding: 18px 0;
+  background: #7B2D1A;
+  border-radius: 10px;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-top: 8px;
+  transition: opacity 0.2s;
+}
+
+.applyBtn:hover {
+  opacity: 0.88;
+}
+
+/* ─── Event 03 ──────────────────────────────────────────────── */
+.event03Section {
+  background: #000;
+}
+
+.event03Img {
+  width: 100%;
+  display: block;
+}
+
+/* ─── Disclaimer ────────────────────────────────────────────── */
+.disclaimer {
+  background: #1A1A1A;
+  padding: 40px 45px 60px;
+}
+
+.disclaimerTitle {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.disclaimerList {
+  list-style: disc;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.disclaimerList li {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.5;
+}
