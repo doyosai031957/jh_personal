@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import styles from './App.module.css';
 import heroBanner from './assets/hero-banner.png';
 import pointsCoin from './assets/points-coin.png';
@@ -25,6 +26,9 @@ function TabIndicator({ active }) {
 }
 
 export default function App() {
+  const [showModal, setShowModal] = useState(false);
+  const [showComplete, setShowComplete] = useState(false);
+
   return (
     <div className={styles.page}>
 
@@ -115,7 +119,7 @@ export default function App() {
         <p className={styles.event02Sub}>바이알 100ML 럭키드로우</p>
         <p className={styles.event02Sub}>(20명)</p>
         <img src={bottleEvent02} alt="타운브랜치 오버프루프 바이알" className={styles.bottleImg02} />
-        <button className={styles.applyBtn}>응모하기</button>
+        <button className={styles.applyBtn} onClick={() => setShowModal(true)}>응모하기</button>
       </div>
 
       {/* ── Event 03 ─────────────────────────────────────────── */}
@@ -136,6 +140,41 @@ export default function App() {
           <li>본 이벤트는 당사 혹은 파트너사의 사정에 따라 일부 변경되거나 조기 종료될 수 있습니다.</li>
         </ul>
       </div>
+
+      {/* ── Apply Modal ──────────────────────────────────────── */}
+      {showComplete && (
+        <div className={styles.modalOverlay} onClick={() => setShowComplete(false)}>
+          <div className={styles.modalBox} onClick={(e) => e.stopPropagation()}>
+            <h2 className={styles.modalTitle}>참여가 완료되었습니다</h2>
+            <button className={styles.modalConfirmBtn} onClick={() => setShowComplete(false)}>확인</button>
+          </div>
+        </div>
+      )}
+
+      {showModal && (
+        <div className={styles.modalOverlay} onClick={() => setShowModal(false)}>
+          <div className={styles.modalBox} onClick={(e) => e.stopPropagation()}>
+            <h2 className={styles.modalTitle}>이벤트에 참여하시겠습니까?</h2>
+            <div className={styles.modalInfoBox}>
+              <div className={styles.modalInfoRow}>
+                <span className={styles.modalInfoLabel}>현재 참여자 수</span>
+                <span className={styles.modalInfoValue}>128명</span>
+              </div>
+              <hr className={styles.modalDivider} />
+              <div className={styles.modalInfoRow}>
+                <span className={styles.modalInfoLabel}>당첨 확률</span>
+                <span className={styles.modalInfoValue}>15.6%</span>
+              </div>
+            </div>
+            <p className={styles.modalNotice}>참여 시 100 마일리지 사용</p>
+            <p className={styles.modalWarn}>참여 후에는 취소할 수 없습니다</p>
+            <div className={styles.modalBtnRow}>
+              <button className={styles.modalCancelBtn} onClick={() => setShowModal(false)}>취소</button>
+              <button className={styles.modalConfirmBtn} onClick={() => { setShowModal(false); setShowComplete(true); }}>참여</button>
+            </div>
+          </div>
+        </div>
+      )}
 
     </div>
   );

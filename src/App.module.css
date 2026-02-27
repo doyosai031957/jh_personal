@@ -368,8 +368,128 @@
 
 .disclaimerList li {
   font-family: 'Pretendard', sans-serif;
-  font-size: 18px;
+  font-size: 12px;
   font-weight: 700;
   color: #fff;
-  line-height: 1.5;
+  line-height: 0.5;
+}
+
+/* ─── Modal ────────────────────────────────────────────────── */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalBox {
+  background: #1A1A1A;
+  border-radius: 16px;
+  padding: 32px 28px 24px;
+  width: 85%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.modalTitle {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+}
+
+.modalInfoBox {
+  width: 100%;
+  background: #2A2A2A;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.modalInfoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.modalInfoLabel {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #aaa;
+}
+
+.modalInfoValue {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #E8831A;
+}
+
+.modalDivider {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 0;
+}
+
+.modalNotice {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #E8831A;
+  text-align: center;
+}
+
+.modalWarn {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #888;
+  text-align: center;
+}
+
+.modalBtnRow {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.modalCancelBtn {
+  flex: 1;
+  padding: 14px 0;
+  background: #333;
+  border-radius: 10px;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+.modalCancelBtn:hover {
+  opacity: 0.88;
+}
+
+.modalConfirmBtn {
+  flex: 1;
+  padding: 14px 0;
+  background: linear-gradient(90deg, #762B18 0%, #C74829 100%);
+  border-radius: 10px;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+.modalConfirmBtn:hover {
+  opacity: 0.88;
 }
