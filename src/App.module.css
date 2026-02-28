@@ -322,7 +322,7 @@
   background: #7B2D1A;
   border-radius: 10px;
   font-family: 'Pretendard', sans-serif;
-  font-size: 32px;
+  font-size: 24px;
   font-weight: 700;
   color: #fff;
   text-align: center;
@@ -386,11 +386,11 @@
 }
 
 .modalBox {
-  background: #1A1A1A;
-  border-radius: 16px;
-  padding: 32px 28px 24px;
-  width: 85%;
-  max-width: 380px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px 20px 24px;
+  width: 351px;
+  max-width: 90%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -399,79 +399,137 @@
 
 .modalTitle {
   font-family: 'Pretendard', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  color: #101219;
   text-align: center;
+  letter-spacing: -0.48px;
+  line-height: 20px;
 }
 
 .modalInfoBox {
   width: 100%;
-  background: #2A2A2A;
-  border-radius: 10px;
-  padding: 16px 20px;
+  background: #F1F3F7;
+  border-radius: 12px;
+  padding: 16px 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
 }
 
 .modalInfoRow {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 8px 0;
+  gap: 10px;
 }
 
 .modalInfoLabel {
   font-family: 'Pretendard', sans-serif;
   font-size: 14px;
   font-weight: 500;
-  color: #aaa;
+  color: rgba(0, 0, 0, 0.7);
+  letter-spacing: -0.42px;
+  line-height: 20px;
 }
 
 .modalInfoValue {
   font-family: 'Pretendard', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #E8831A;
+  font-size: 14px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.42px;
+  line-height: 20px;
 }
 
-.modalDivider {
-  border: none;
-  border-top: 1px solid #444;
-  margin: 0;
+.modalProbRow {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.modalProbIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.modalProbTextWrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.modalProbLabel {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0066FF;
+  letter-spacing: -0.41px;
+  line-height: 17px;
+}
+
+.modalProbValue {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0066FF;
+  letter-spacing: -0.41px;
+  line-height: 17px;
+}
+
+.modalNoticeWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
 }
 
 .modalNotice {
   font-family: 'Pretendard', sans-serif;
   font-size: 14px;
   font-weight: 600;
-  color: #E8831A;
+  color: #101219;
   text-align: center;
+  letter-spacing: -0.42px;
+  line-height: 20px;
+}
+
+.modalNoticeGreen {
+  color: #00AE5F;
 }
 
 .modalWarn {
   font-family: 'Pretendard', sans-serif;
-  font-size: 12px;
-  font-weight: 500;
-  color: #888;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6);
   text-align: center;
+  letter-spacing: -0.42px;
+  line-height: 20px;
 }
 
 .modalBtnRow {
   display: flex;
-  gap: 12px;
+  gap: 8px;
   width: 100%;
   margin-top: 4px;
 }
 
 .modalCancelBtn {
   flex: 1;
-  padding: 14px 0;
-  background: #333;
-  border-radius: 10px;
+  padding: 12px 20px;
+  background: #fff;
+  border: 1px solid #EBEBEB;
+  border-radius: 6px;
   font-family: 'Pretendard', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.42px;
+  line-height: 22px;
   transition: opacity 0.2s;
+  cursor: pointer;
 }
 
 .modalCancelBtn:hover {
@@ -480,14 +538,18 @@
 
 .modalConfirmBtn {
   flex: 1;
-  padding: 14px 0;
-  background: linear-gradient(90deg, #762B18 0%, #C74829 100%);
-  border-radius: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(to top, #00351D 0%, #00522D 100%);
+  border: none;
+  border-radius: 6px;
   font-family: 'Pretendard', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 600;
   color: #fff;
+  letter-spacing: -0.42px;
+  line-height: 22px;
   transition: opacity 0.2s;
+  cursor: pointer;
 }
 
 .modalConfirmBtn:hover {

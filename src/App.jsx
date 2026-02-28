@@ -146,7 +146,7 @@ export default function App() {
         <div className={styles.modalOverlay} onClick={() => setShowComplete(false)}>
           <div className={styles.modalBox} onClick={(e) => e.stopPropagation()}>
             <h2 className={styles.modalTitle}>참여가 완료되었습니다</h2>
-            <button className={styles.modalConfirmBtn} onClick={() => setShowComplete(false)}>확인</button>
+            <button className={styles.modalConfirmBtn} style={{ width: '100%' }} onClick={() => setShowComplete(false)}>확인</button>
           </div>
         </div>
       )}
@@ -154,20 +154,26 @@ export default function App() {
       {showModal && (
         <div className={styles.modalOverlay} onClick={() => setShowModal(false)}>
           <div className={styles.modalBox} onClick={(e) => e.stopPropagation()}>
-            <h2 className={styles.modalTitle}>이벤트에 참여하시겠습니까?</h2>
+            <h2 className={styles.modalTitle}>이벤트를 참여 하시겠습니까?</h2>
             <div className={styles.modalInfoBox}>
               <div className={styles.modalInfoRow}>
                 <span className={styles.modalInfoLabel}>현재 참여자 수</span>
-                <span className={styles.modalInfoValue}>128명</span>
+                <span className={styles.modalInfoValue}>26명</span>
               </div>
-              <hr className={styles.modalDivider} />
-              <div className={styles.modalInfoRow}>
-                <span className={styles.modalInfoLabel}>당첨 확률</span>
-                <span className={styles.modalInfoValue}>15.6%</span>
+              <div className={styles.modalProbRow}>
+                <svg className={styles.modalProbIcon} viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 2C2.67157 2 2 2.67157 2 3.5V12.5C2 13.3284 2.67157 14 3.5 14H7.5C7.77614 14 8 13.7761 8 13.5C8 13.2239 7.77614 13 7.5 13H3.5C3.22386 13 3 12.7761 3 12.5V3.5C3 3.22386 3.22386 3 3.5 3H9.79289L13 6.20711V8.5C13 8.77614 13.2239 9 13.5 9C13.7761 9 14 8.77614 14 8.5V6C14 5.86739 13.9473 5.74021 13.8536 5.64645L10.3536 2.14645C10.2598 2.05268 10.1326 2 10 2H3.5ZM11 10.5C11 10.2239 10.7761 10 10.5 10C10.2239 10 10 10.2239 10 10.5V13.5C10 13.7761 10.2239 14 10.5 14C10.7761 14 11 13.7761 11 13.5V10.5ZM12.5 11C12.7761 11 13 11.2239 13 11.5V13.5C13 13.7761 12.7761 14 12.5 14C12.2239 14 12 13.7761 12 13.5V11.5C12 11.2239 12.2239 11 12.5 11Z" fill="#0066FF"/>
+                </svg>
+                <div className={styles.modalProbTextWrap}>
+                  <span className={styles.modalProbLabel}>이벤트 참여시 당첨 확률</span>
+                  <span className={styles.modalProbValue}>7.4%</span>
+                </div>
               </div>
             </div>
-            <p className={styles.modalNotice}>참여 시 100 마일리지 사용</p>
-            <p className={styles.modalWarn}>참여 후에는 취소할 수 없습니다</p>
+            <div className={styles.modalNoticeWrap}>
+              <p className={styles.modalNotice}>참여 시 <span className={styles.modalNoticeGreen}>100</span> 마일리지 사용</p>
+              <p className={styles.modalWarn}>참여 후에는 취소할 수 없습니다.</p>
+            </div>
             <div className={styles.modalBtnRow}>
               <button className={styles.modalCancelBtn} onClick={() => setShowModal(false)}>취소</button>
               <button className={styles.modalConfirmBtn} onClick={() => { setShowModal(false); setShowComplete(true); }}>참여</button>
