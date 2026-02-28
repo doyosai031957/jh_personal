@@ -23,7 +23,7 @@ export default function EventOneSection() {
           alt="PATRON EL ALTO 테킬라 700ML 40% 멕시코"
           className={styles.productLogo}
         />
-        <p className={styles.price}>500,000원</p>
+        <p className={styles.price}>240,000원</p>
       </div>
 
       {/* Bottle image */}

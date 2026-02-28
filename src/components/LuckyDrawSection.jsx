@@ -1,6 +1,8 @@
+import { useState } from 'react';
 import styles from './LuckyDrawSection.module.css';
+import DrawModal from './DrawModal';
 
-function DrawItem({ label, titleGold, titleRest, subtitle, bottleImg, bottleAlt, bottleClass }) {
+function DrawItem({ label, titleGold, titleRest, subtitle, bottleImg, bottleAlt, bottleClass, onApply }) {
   return (
     <div className={styles.drawItem}>
       <div className={styles.textGroup}>
@@ -15,14 +17,19 @@ function DrawItem({ label, titleGold, titleRest, subtitle, bottleImg, bottleAlt,
         alt={bottleAlt}
         className={`${styles.bottleImg} ${bottleClass || ''}`}
       />
-      <button className={styles.applyBtn}>응모하기</button>
+      <button className={styles.applyBtn} onClick={onApply}>응모하기</button>
     </div>
   );
 }
 
 export default function LuckyDrawSection() {
+  const [showModal, setShowModal] = useState(false);
+
   return (
     <section className={styles.section}>
+      <div className={styles.eventHeader}>
+        <p className={styles.eventLabel}>EVENT 02</p>
+      </div>
       <DrawItem
         label="구매권 럭키드로우"
         titleGold="패트론"
@@ -31,6 +38,7 @@ export default function LuckyDrawSection() {
         bottleImg="/images/patron-xo-cafe-bottle.png"
         bottleAlt="패트론 XO 카페 병"
         bottleClass={styles.cafeBottle}
+        onApply={() => setShowModal(true)}
       />
       <DrawItem
         label="구매권 럭키드로우"
@@ -40,7 +48,14 @@ export default function LuckyDrawSection() {
         bottleImg="/images/patron-el-alto-bottle-tall.png"
         bottleAlt="패트론 엘 알토 병"
         bottleClass={styles.elAltoBottle}
+        onApply={() => setShowModal(true)}
       />
+      {showModal && (
+        <DrawModal
+          onClose={() => setShowModal(false)}
+          onConfirm={() => setShowModal(false)}
+        />
+      )}
     </section>
   );
 }

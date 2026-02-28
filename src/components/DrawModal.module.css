@@ -1,0 +1,163 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  width: min(90%, 351px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 38px 20px 24px;
+  gap: 24px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.48px;
+  line-height: 20px;
+}
+
+.infoCard {
+  background: #F1F3F8;
+  border-radius: 12px;
+  padding: 16px 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.participantRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.participantLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.7);
+  letter-spacing: -0.42px;
+  line-height: 20px;
+}
+
+.participantCount {
+  font-size: 14px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.42px;
+  line-height: 20px;
+}
+
+.chanceRow {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.chanceIcon {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chanceIcon svg {
+  width: 11px;
+  height: 15px;
+}
+
+.chanceText {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0066FF;
+  letter-spacing: -0.41px;
+}
+
+.chancePercent {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0066FF;
+  letter-spacing: -0.41px;
+  margin-left: 4px;
+}
+
+.warningGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.costText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.42px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.costHighlight {
+  font-weight: 600;
+  color: #00AE5F;
+}
+
+.cautionText {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6);
+  letter-spacing: -0.42px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.btnRow {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.cancelBtn {
+  flex: 1;
+  height: 46px;
+  background: #fff;
+  border: 1px solid #EBEBEB;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #101219;
+  letter-spacing: -0.42px;
+  cursor: pointer;
+  font-family: var(--font-primary);
+}
+
+.confirmBtn {
+  flex: 1;
+  height: 46px;
+  background: linear-gradient(to top, #00351D, #00522D);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: -0.42px;
+  cursor: pointer;
+  font-family: var(--font-primary);
+}
